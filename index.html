@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium portfolio and client-generation website for Mehul Prasad, a web developer and digital solutions expert.">
+  <meta name="theme-color" content="#050816">
+  <title>Mehul Prasad | Web Developer | Digital Solutions Expert</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-slate-100 antialiased">
+  <div id="preloader" class="fixed inset-0 z-[100] flex items-center justify-center bg-brand-950">
+    <div class="flex flex-col items-center gap-5">
+      <div class="relative h-20 w-20">
+        <span class="absolute inset-0 rounded-full border border-cyan-300/20"></span>
+        <span class="absolute inset-2 rounded-full border-2 border-l-transparent border-t-cyan-300 border-r-blue-400 border-b-pink-400 animate-spin"></span>
+        <span class="absolute inset-5 rounded-full bg-cyan-300/20 blur-md"></span>
+      </div>
+      <p class="text-xs uppercase tracking-[0.45em] text-slate-400">Loading Premium Experience</p>
+    </div>
+  </div>
+
+  <div class="pointer-events-none fixed inset-0 -z-20 overflow-hidden">
+    <div class="orb left-[-5rem] top-20 h-40 w-40 bg-cyan-400/20"></div>
+    <div class="orb orb-delay-4 right-10 top-24 h-56 w-56 bg-blue-500/15"></div>
+    <div class="orb orb-delay-8 bottom-20 left-[15%] h-48 w-48 bg-pink-500/12"></div>
+    <div class="orb orb-delay-2 bottom-[-4rem] right-[12%] h-64 w-64 bg-emerald-400/12"></div>
+  </div>
+
+  <button id="backToTop" type="button" class="fixed bottom-6 left-6 z-40 inline-flex translate-y-4 items-center gap-2 rounded-full border border-white/10 bg-slate-950/80 px-4 py-3 text-sm font-semibold text-white shadow-card backdrop-blur-xl transition duration-300 opacity-0 pointer-events-none">
+    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M12 19V5"></path>
+      <path d="m5 12 7-7 7 7"></path>
+    </svg>
+    Back to Top
+  </button>
+
+  <button type="button" data-modal-open class="fixed right-5 top-1/2 z-40 hidden -translate-y-1/2 rounded-full border border-cyan-300/30 bg-slate-950/85 px-4 py-3 text-sm font-semibold text-cyan-100 shadow-glow backdrop-blur-xl transition hover:-translate-y-[52%] hover:border-cyan-200 xl:flex">
+    Book Demo
+  </button>
+
+  <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20a%20website" target="_blank" rel="noreferrer" class="fixed bottom-6 right-6 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-emerald-400 to-green-500 text-slate-950 shadow-[0_18px_45px_rgba(16,185,129,0.32)] transition hover:scale-105" aria-label="Chat on WhatsApp">
+    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M19.05 4.91A9.82 9.82 0 0 0 12.08 2C6.6 2 2.14 6.45 2.14 11.93c0 1.76.46 3.49 1.33 5.02L2 22l5.2-1.37a9.9 9.9 0 0 0 4.87 1.24h.01c5.48 0 9.93-4.45 9.93-9.93 0-2.65-1.03-5.14-2.96-7.03ZM12.08 20.2h-.01a8.28 8.28 0 0 1-4.22-1.16l-.3-.18-3.09.82.83-3.01-.2-.31a8.27 8.27 0 0 1-1.28-4.43c0-4.56 3.71-8.27 8.28-8.27 2.2 0 4.26.86 5.82 2.42a8.18 8.18 0 0 1 2.43 5.84c0 4.56-3.72 8.28-8.28 8.28Z"></path>
+    </svg>
+  </a>
+
+  <header class="fixed inset-x-0 top-0 z-50">
+    <nav id="navbar" class="mx-auto max-w-7xl px-4 pt-4 sm:px-6 lg:px-8">
+      <div id="navShell" class="section-shell flex items-center justify-between rounded-full px-4 py-3 transition duration-300">
+        <a href="#home" class="flex items-center gap-3" data-scroll>
+          <span class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-cyan-300 via-blue-400 to-pink-400 text-sm font-extrabold text-brand-950">MP</span>
+          <div>
+            <p class="font-display text-sm font-semibold tracking-wide text-white">Mehul Prasad</p>
+            <p class="text-xs text-slate-400">Web Developer | Digital Solutions Expert</p>
+          </div>
+        </a>
+
+        <div class="hidden items-center gap-7 lg:flex">
+          <a href="#about" data-scroll class="text-sm font-medium text-slate-300 transition hover:text-cyan-200">About</a>
+          <a href="#skills" data-scroll class="text-sm font-medium text-slate-300 transition hover:text-cyan-200">Skills</a>
+          <a href="#services" data-scroll class="text-sm font-medium text-slate-300 transition hover:text-cyan-200">Services</a>
+          <a href="#projects" data-scroll class="text-sm font-medium text-slate-300 transition hover:text-cyan-200">Projects</a>
+          <a href="#experience" data-scroll class="text-sm font-medium text-slate-300 transition hover:text-cyan-200">Experience</a>
+          <a href="#contact" data-scroll class="text-sm font-medium text-slate-300 transition hover:text-cyan-200">Contact</a>
+        </div>
+
+        <div class="hidden items-center gap-3 lg:flex">
+          <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20a%20website" target="_blank" rel="noreferrer" class="rounded-full border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-semibold text-slate-100 transition hover:border-cyan-300/40 hover:bg-white/10">WhatsApp Me</a>
+          <button type="button" data-modal-open class="rounded-full bg-gradient-to-r from-cyan-300 via-blue-400 to-pink-400 px-5 py-2.5 text-sm font-semibold text-brand-950 shadow-glow transition hover:scale-[1.02]">Book Demo</button>
+        </div>
+
+        <button id="mobileMenuButton" type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-100 lg:hidden" aria-label="Toggle menu" aria-expanded="false">
+          <svg id="menuOpenIcon" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 17h16"></path>
+          </svg>
+          <svg id="menuCloseIcon" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m6 6 12 12"></path>
+            <path d="m18 6-12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobileMenu" class="section-shell mt-3 hidden rounded-[1.75rem] p-5 lg:hidden">
+        <div class="flex flex-col gap-4">
+          <a href="#about" data-scroll class="text-sm font-medium text-slate-200">About</a>
+          <a href="#skills" data-scroll class="text-sm font-medium text-slate-200">Skills</a>
+          <a href="#services" data-scroll class="text-sm font-medium text-slate-200">Services</a>
+          <a href="#projects" data-scroll class="text-sm font-medium text-slate-200">Projects</a>
+          <a href="#experience" data-scroll class="text-sm font-medium text-slate-200">Experience</a>
+          <a href="#contact" data-scroll class="text-sm font-medium text-slate-200">Contact</a>
+          <div class="grid gap-3 pt-2 sm:grid-cols-2">
+            <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20a%20website" target="_blank" rel="noreferrer" class="rounded-full border border-white/10 bg-white/5 px-4 py-3 text-center text-sm font-semibold text-white">WhatsApp Me</a>
+            <button type="button" data-modal-open class="rounded-full bg-gradient-to-r from-cyan-300 via-blue-400 to-pink-400 px-4 py-3 text-sm font-semibold text-brand-950">Book Demo</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="relative">
+    <section id="home" class="relative overflow-hidden pt-28 sm:pt-32 lg:pt-36">
+      <div id="heroParticles" class="pointer-events-none absolute inset-0 -z-10"></div>
+      <div class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8 lg:pb-24">
+        <div class="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+          <div class="reveal">
+            <span class="inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.28em] text-cyan-100">
+              Conversion-First Web Development
+            </span>
+            <h1 class="mt-6 font-display text-4xl font-extrabold leading-tight text-white sm:text-5xl lg:text-7xl">
+              Mehul Prasad
+            </h1>
+            <p class="mt-4 text-lg font-semibold text-slate-200 sm:text-xl">
+              Web Developer | Digital Solutions Expert
+            </p>
+            <div class="mt-6 flex flex-wrap items-center gap-2 text-2xl font-semibold text-slate-100 sm:text-3xl">
+              <span id="typedText" class="gradient-text font-display"></span>
+              <span class="type-cursor text-cyan-200">|</span>
+            </div>
+            <p class="mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
+              I design premium websites and lead-generation pages that help businesses look credible, load fast, rank better, and turn visitors into real client enquiries.
+            </p>
+
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <button type="button" data-modal-open class="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-cyan-300 via-blue-400 to-pink-400 px-6 py-4 text-sm font-semibold text-brand-950 shadow-glow transition hover:scale-[1.02]">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M8 7V3"></path>
+                  <path d="M16 7V3"></path>
+                  <rect x="3" y="5" width="18" height="16" rx="2"></rect>
+                  <path d="M3 10h18"></path>
+                </svg>
+                Book a Call
+              </button>
+              <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20a%20website" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 bg-white/5 px-6 py-4 text-sm font-semibold text-white transition hover:border-cyan-300/40 hover:bg-white/10">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19.05 4.91A9.82 9.82 0 0 0 12.08 2C6.6 2 2.14 6.45 2.14 11.93c0 1.76.46 3.49 1.33 5.02L2 22l5.2-1.37a9.9 9.9 0 0 0 4.87 1.24h.01c5.48 0 9.93-4.45 9.93-9.93 0-2.65-1.03-5.14-2.96-7.03Zm-6.97 15.29h-.01a8.28 8.28 0 0 1-4.22-1.16l-.3-.18-3.09.82.83-3.01-.2-.31a8.27 8.27 0 0 1-1.28-4.43c0-4.56 3.71-8.27 8.28-8.27 2.2 0 4.26.86 5.82 2.42a8.18 8.18 0 0 1 2.43 5.84c0 4.56-3.72 8.28-8.28 8.28Z"></path>
+                </svg>
+                WhatsApp Me
+              </a>
+              <a href="assets/Mehul-Prasad-Resume.html" download class="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 bg-slate-950/65 px-6 py-4 text-sm font-semibold text-white transition hover:border-pink-300/40 hover:bg-slate-900/70">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3v12"></path>
+                  <path d="m7 10 5 5 5-5"></path>
+                  <path d="M5 21h14"></path>
+                </svg>
+                Download Resume
+              </a>
+            </div>
+
+            <div class="mt-8 grid gap-4 sm:grid-cols-3">
+              <div class="highlight-card section-shell relative rounded-3xl p-4">
+                <p class="text-2xl font-extrabold text-white">Fast</p>
+                <p class="mt-1 text-sm text-slate-400">Mobile-first builds with clean, optimized frontend structure.</p>
+              </div>
+              <div class="highlight-card section-shell relative rounded-3xl p-4">
+                <p class="text-2xl font-extrabold text-white">Smart</p>
+                <p class="mt-1 text-sm text-slate-400">Lead-focused layouts, strong CTA placement, and clear user flow.</p>
+              </div>
+              <div class="highlight-card section-shell relative rounded-3xl p-4">
+                <p class="text-2xl font-extrabold text-white">Ready</p>
+                <p class="mt-1 text-sm text-slate-400">SEO-aware, business-friendly websites that are ready to launch.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal relative">
+            <div class="section-shell relative rounded-[2rem] p-5 shadow-glow sm:p-7">
+              <div class="flex flex-wrap items-start justify-between gap-4">
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-[0.34em] text-cyan-200/80">Premium Build Stack</p>
+                  <h2 class="mt-3 font-display text-2xl font-bold text-white sm:text-3xl">A website that works like a sales asset</h2>
+                </div>
+                <span class="rounded-full border border-emerald-400/25 bg-emerald-400/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-100">Open for New Projects</span>
+              </div>
+
+              <div class="mt-6 rounded-[1.75rem] border border-white/10 bg-slate-950/75 p-5">
+                <div class="flex items-center gap-2">
+                  <span class="h-3 w-3 rounded-full bg-rose-400"></span>
+                  <span class="h-3 w-3 rounded-full bg-amber-400"></span>
+                  <span class="h-3 w-3 rounded-full bg-emerald-400"></span>
+                </div>
+                <div class="mt-5 rounded-[1.5rem] bg-gradient-to-br from-cyan-300/14 via-blue-400/10 to-pink-400/10 p-5">
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <p class="text-sm text-slate-400">Client Funnel</p>
+                      <p class="mt-1 text-xl font-semibold text-white">Traffic -> Trust -> Leads -> Calls</p>
+                    </div>
+                    <div class="rounded-full border border-cyan-300/20 bg-cyan-300/10 px-3 py-1 text-xs font-semibold text-cyan-100">WhatsApp Integrated</div>
+                  </div>
+                  <div class="mt-6 grid gap-4 sm:grid-cols-3">
+                    <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                      <p class="text-xs uppercase tracking-[0.22em] text-slate-400">Performance</p>
+                      <p class="mt-3 text-3xl font-bold text-white">98%</p>
+                      <p class="mt-1 text-sm text-slate-400">Mobile-first UI focus</p>
+                    </div>
+                    <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                      <p class="text-xs uppercase tracking-[0.22em] text-slate-400">Lead Ready</p>
+                      <p class="mt-3 text-3xl font-bold text-white">24/7</p>
+                      <p class="mt-1 text-sm text-slate-400">Forms, CTA flow, WhatsApp</p>
+                    </div>
+                    <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                      <p class="text-xs uppercase tracking-[0.22em] text-slate-400">SEO Base</p>
+                      <p class="mt-3 text-3xl font-bold text-white">A+</p>
+                      <p class="mt-1 text-sm text-slate-400">Structured content foundation</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 grid gap-4 sm:grid-cols-2">
+                <div class="rounded-[1.5rem] border border-white/10 bg-white/5 p-5">
+                  <div class="flex items-center justify-between">
+                    <p class="text-sm font-semibold text-white">What you get</p>
+                    <span class="text-xs uppercase tracking-[0.2em] text-cyan-200">Core</span>
+                  </div>
+                  <ul class="mt-4 space-y-3 text-sm text-slate-300">
+                    <li class="flex gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-cyan-300"></span><span>Premium dark UI with glassmorphism and motion.</span></li>
+                    <li class="flex gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-cyan-300"></span><span>Strong CTA hierarchy to increase enquiries.</span></li>
+                    <li class="flex gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-cyan-300"></span><span>Responsive build that feels polished on every screen.</span></li>
+                  </ul>
+                </div>
+                <div class="rounded-[1.5rem] border border-white/10 bg-white/5 p-5">
+                  <div class="flex items-center justify-between">
+                    <p class="text-sm font-semibold text-white">Launch path</p>
+                    <span class="text-xs uppercase tracking-[0.2em] text-pink-200">Process</span>
+                  </div>
+                  <div class="mt-4 space-y-4">
+                    <div>
+                      <div class="mb-2 flex items-center justify-between text-xs uppercase tracking-[0.22em] text-slate-400">
+                        <span>Discovery</span>
+                        <span>25%</span>
+                      </div>
+                      <div class="h-2 rounded-full bg-white/10"><div class="h-full w-1/4 rounded-full bg-gradient-to-r from-cyan-300 to-blue-400"></div></div>
+                    </div>
+                    <div>
+                      <div class="mb-2 flex items-center justify-between text-xs uppercase tracking-[0.22em] text-slate-400">
+                        <span>Design + Build</span>
+                        <span>70%</span>
+                      </div>
+                      <div class="h-2 rounded-full bg-white/10"><div class="h-full w-[70%] rounded-full bg-gradient-to-r from-blue-400 to-pink-400"></div></div>
+                    </div>
+                    <div>
+                      <div class="mb-2 flex items-center justify-between text-xs uppercase tracking-[0.22em] text-slate-400">
+                        <span>Launch</span>
+                        <span>100%</span>
+                      </div>
+                      <div class="h-2 rounded-full bg-white/10"><div class="h-full w-full rounded-full bg-gradient-to-r from-emerald-300 to-cyan-300"></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="section-shell absolute -bottom-6 -right-2 hidden rounded-3xl px-5 py-4 lg:block">
+              <p class="text-xs uppercase tracking-[0.28em] text-slate-400">Best fit</p>
+              <p class="mt-2 text-lg font-semibold text-white">Business websites, funnels, and personal brands</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 reveal text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.35em] text-cyan-200">About Me</p>
+          <h2 class="mt-4 font-display text-3xl font-bold text-white sm:text-4xl">Frontend first, full-stack ready, and focused on business results</h2>
+          <p class="mx-auto mt-4 max-w-3xl text-base leading-8 text-slate-400">
+            I help businesses and personal brands stand out online with fast websites, modern interfaces, backend-ready features, and digital strategies that support visibility and growth.
+          </p>
+        </div>
+
+        <div class="grid gap-8 lg:grid-cols-[0.92fr_1.08fr]">
+          <div class="reveal section-shell rounded-[2rem] p-6 sm:p-8">
+            <div class="overflow-hidden rounded-[1.75rem] border border-white/10 bg-gradient-to-br from-cyan-300/10 via-white/5 to-pink-400/10 p-4">
+              <img src="assets/images/mehul-avatar.svg" alt="Illustrated profile card for Mehul Prasad" class="w-full rounded-[1.5rem] border border-white/10 bg-slate-950/60 object-cover">
+            </div>
+            <div class="mt-6 grid gap-4 sm:grid-cols-3">
+              <div class="rounded-3xl border border-white/10 bg-white/5 p-4 text-center">
+                <p class="text-3xl font-bold text-white">12+</p>
+                <p class="mt-1 text-sm text-slate-400">Projects</p>
+              </div>
+              <div class="rounded-3xl border border-white/10 bg-white/5 p-4 text-center">
+                <p class="text-3xl font-bold text-white">15+</p>
+                <p class="mt-1 text-sm text-slate-400">Skills</p>
+              </div>
+              <div class="rounded-3xl border border-white/10 bg-white/5 p-4 text-center">
+                <p class="text-3xl font-bold text-white">1+</p>
+                <p class="mt-1 text-sm text-slate-400">Years</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal section-shell rounded-[2rem] p-6 sm:p-8">
+            <div class="grid gap-6 sm:grid-cols-2">
+              <div class="rounded-[1.75rem] border border-cyan-300/15 bg-cyan-300/10 p-5">
+                <p class="text-xs font-semibold uppercase tracking-[0.28em] text-cyan-100">Frontend Development</p>
+                <h3 class="mt-3 text-xl font-bold text-white">Interfaces that feel modern, premium, and intentional</h3>
+                <p class="mt-3 text-sm leading-7 text-slate-300">I build responsive UI with HTML, CSS, Tailwind, and JavaScript that stays clean, fast, and conversion-friendly.</p>
+              </div>
+              <div class="rounded-[1.75rem] border border-blue-300/15 bg-blue-300/10 p-5">
+                <p class="text-xs font-semibold uppercase tracking-[0.28em] text-blue-100">Backend Foundation</p>
+                <h3 class="mt-3 text-xl font-bold text-white">API-ready websites with business logic in mind</h3>
+                <p class="mt-3 text-sm leading-7 text-slate-300">I also work with Node.js and MongoDB for dynamic features, forms, lead storage, and scalable web workflows.</p>
+              </div>
+              <div class="rounded-[1.75rem] border border-pink-300/15 bg-pink-300/10 p-5 sm:col-span-2">
+                <p class="text-xs font-semibold uppercase tracking-[0.28em] text-pink-100">Digital Marketing Support</p>
+                <h3 class="mt-3 text-xl font-bold text-white">Web development backed by SEO and advertising awareness</h3>
+                <p class="mt-3 text-sm leading-7 text-slate-300">Beyond code, I understand SEO, ads, and social visibility, which helps me build pages that do more than look good. They are designed to attract attention and convert interest.</p>
+              </div>
+            </div>
+
+            <div class="mt-8 grid gap-4 sm:grid-cols-2">
+              <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+                <p class="text-sm font-semibold text-white">Why clients choose this approach</p>
+                <ul class="mt-4 space-y-3 text-sm text-slate-300">
+                  <li class="flex gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-cyan-300"></span><span>Clear CTA placement and lead paths.</span></li>
+                  <li class="flex gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-cyan-300"></span><span>Premium design without sacrificing usability.</span></li>
+                  <li class="flex gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-cyan-300"></span><span>Web development prioritized before everything else.</span></li>
+                </ul>
+              </div>
+              <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+                <p class="text-sm font-semibold text-white">Ideal clients</p>
+                <div class="mt-4 flex flex-wrap gap-3 text-sm text-slate-200">
+                  <span class="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2">Founders</span>
+                  <span class="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2">Local Businesses</span>
+                  <span class="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2">Coaches</span>
+                  <span class="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2">Creators</span>
+                  <span class="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2">Consultants</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 reveal text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.35em] text-cyan-200">Skills</p>
+          <h2 class="mt-4 font-display text-3xl font-bold text-white sm:text-4xl">The web development stack that drives the most impact</h2>
+          <p class="mx-auto mt-4 max-w-3xl text-base leading-8 text-slate-400">
+            Web development stays at the center, supported by practical tools and digital marketing skills that help businesses operate smarter and grow faster.
+          </p>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-3">
+          <div class="reveal section-shell rounded-[2rem] p-6 sm:p-8 lg:col-span-2">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-[0.28em] text-cyan-100">Main Highlight</p>
+                <h3 class="mt-3 font-display text-2xl font-bold text-white">Web Development</h3>
+              </div>
+              <span class="rounded-full border border-cyan-300/20 bg-cyan-300/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100">Core Revenue Skill</span>
+            </div>
+
+            <div class="mt-8 space-y-6">
+              <div>
+                <div class="mb-3 flex items-center justify-between text-sm font-medium text-slate-200">
+                  <span>HTML5 & Semantic Structure</span>
+                  <span>98%</span>
+                </div>
+                <div class="h-3 overflow-hidden rounded-full bg-white/10">
+                  <div class="progress-fill h-full rounded-full bg-gradient-to-r from-cyan-300 via-blue-400 to-pink-400" data-progress="98"></div>
+                </div>
+              </div>
+              <div>
+                <div class="mb-3 flex items-center justify-between text-sm font-medium text-slate-200">
+                  <span>CSS, Tailwind, Responsive UI</span>
+                  <span>96%</span>
+                </div>
+                <div class="h-3 overflow-hidden rounded-full bg-white/10">
+                  <div class="progress-fill h-full rounded-full bg-gradient-to-r from-cyan-300 via-blue-400 to-pink-400" data-progress="96"></div>
+                </div>
+              </div>
+              <div>
+                <div class="mb-3 flex items-center justify-between text-sm font-medium text-slate-200">
+                  <span>JavaScript & Frontend Interactions</span>
+                  <span>93%</span>
+                </div>
+                <div class="h-3 overflow-hidden rounded-full bg-white/10">
+                  <div class="progress-fill h-full rounded-full bg-gradient-to-r from-cyan-300 via-blue-400 to-pink-400" data-progress="93"></div>
+                </div>
+              </div>
+              <div>
+                <div class="mb-3 flex items-center justify-between text-sm font-medium text-slate-200">
+                  <span>Node.js & MongoDB</span>
+                  <span>84%</span>
+                </div>
+                <div class="h-3 overflow-hidden rounded-full bg-white/10">
+                  <div class="progress-fill h-full rounded-full bg-gradient-to-r from-cyan-300 via-blue-400 to-pink-400" data-progress="84"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-8 rounded-[1.75rem] border border-white/10 bg-white/5 p-5">
+              <p class="text-sm leading-7 text-slate-300">
+                This is where I create the strongest client value: premium landing pages, business websites, portfolio websites, and responsive frontend experiences that are built to perform.
+              </p>
+            </div>
+          </div>
+
+          <div class="space-y-6">
+            <div class="reveal section-shell rounded-[2rem] p-6">
+              <p class="text-xs font-semibold uppercase tracking-[0.28em] text-blue-100">Tools</p>
+              <h3 class="mt-3 text-2xl font-bold text-white">Business Tools</h3>
+              <div class="mt-6 space-y-5">
+                <div>
+                  <div class="mb-3 flex items-center justify-between text-sm font-medium text-slate-200">
+                    <span>Excel</span>
+                    <span>88%</span>
+                  </div>
+                  <div class="h-3 overflow-hidden rounded-full bg-white/10">
+                    <div class="progress-fill h-full rounded-full bg-gradient-to-r from-blue-300 to-cyan-300" data-progress="88"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="mb-3 flex items-center justify-between text-sm font-medium text-slate-200">
+                    <span>Power BI</span>
+                    <span>76%</span>
+                  </div>
+                  <div class="h-3 overflow-hidden rounded-full bg-white/10">
+                    <div class="progress-fill h-full rounded-full bg-gradient-to-r from-blue-300 to-cyan-300" data-progress="76"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="mb-3 flex items-center justify-between text-sm font-medium text-slate-200">
+                    <span>SAP</span>
+                    <span>70%</span>
+                  </div>
+                  <div class="h-3 overflow-hidden rounded-full bg-white/10">
+                    <div class="progress-fill h-full rounded-full bg-gradient-to-r from-blue-300 to-cyan-300" data-progress="70"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="reveal section-shell rounded-[2rem] p-6">
+              <p class="text-xs font-semibold uppercase tracking-[0.28em] text-pink-100">Marketing</p>
+              <h3 class="mt-3 text-2xl font-bold text-white">Growth Support</h3>
+              <div class="mt-6 space-y-5">
+                <div>
+                  <div class="mb-3 flex items-center justify-between text-sm font-medium text-slate-200">
+                    <span>SEO</span>
+                    <span>82%</span>
+                  </div>
+                  <div class="h-3 overflow-hidden rounded-full bg-white/10">
+                    <div class="progress-fill h-full rounded-full bg-gradient-to-r from-pink-300 to-blue-300" data-progress="82"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="mb-3 flex items-center justify-between text-sm font-medium text-slate-200">
+                    <span>Ads</span>
+                    <span>75%</span>
+                  </div>
+                  <div class="h-3 overflow-hidden rounded-full bg-white/10">
+                    <div class="progress-fill h-full rounded-full bg-gradient-to-r from-pink-300 to-blue-300" data-progress="75"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="mb-3 flex items-center justify-between text-sm font-medium text-slate-200">
+                    <span>Social Media</span>
+                    <span>78%</span>
+                  </div>
+                  <div class="h-3 overflow-hidden rounded-full bg-white/10">
+                    <div class="progress-fill h-full rounded-full bg-gradient-to-r from-pink-300 to-blue-300" data-progress="78"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 reveal text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.35em] text-cyan-200">Services</p>
+          <h2 class="mt-4 font-display text-3xl font-bold text-white sm:text-4xl">Built for clients who need a premium online presence that converts</h2>
+          <p class="mx-auto mt-4 max-w-3xl text-base leading-8 text-slate-400">
+            Every offer is centered around web development and business growth, with smooth onboarding through WhatsApp for faster conversations and quicker project starts.
+          </p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-5">
+          <article class="service-card reveal section-shell relative rounded-[2rem] p-6">
+            <div class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-300/10 text-cyan-200">
+              <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16v12H4z"></path>
+                <path d="M8 20h8"></path>
+                <path d="M12 16v4"></path>
+              </svg>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-white">Website Development</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-300">Custom websites for businesses and professionals who want a premium, trustworthy digital presence.</p>
+            <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20to%20get%20started%20with%20Website%20Development" target="_blank" rel="noreferrer" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-200 transition hover:text-cyan-100">
+              Get Started
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14"></path>
+                <path d="m13 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal section-shell relative rounded-[2rem] p-6">
+            <div class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-300/10 text-blue-200">
+              <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 12h18"></path>
+                <path d="M7 6h10"></path>
+                <path d="M9 18h6"></path>
+              </svg>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-white">Business Landing Pages</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-300">Lead-focused landing pages designed for ads, offers, launches, and WhatsApp-based conversions.</p>
+            <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20to%20get%20started%20with%20a%20Business%20Landing%20Page" target="_blank" rel="noreferrer" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-200 transition hover:text-cyan-100">
+              Get Started
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14"></path>
+                <path d="m13 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal section-shell relative rounded-[2rem] p-6">
+            <div class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-pink-300/10 text-pink-200">
+              <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 3l8 4v10l-8 4-8-4V7l8-4Z"></path>
+                <path d="M12 7v10"></path>
+                <path d="m8 9 8 6"></path>
+              </svg>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-white">Portfolio Websites</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-300">Personal brands and creators get a premium portfolio that feels memorable and client-ready.</p>
+            <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20to%20get%20started%20with%20a%20Portfolio%20Website" target="_blank" rel="noreferrer" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-200 transition hover:text-cyan-100">
+              Get Started
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14"></path>
+                <path d="m13 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal section-shell relative rounded-[2rem] p-6">
+            <div class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-300/10 text-emerald-200">
+              <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 12h16"></path>
+                <path d="M12 4v16"></path>
+                <path d="m17 7-5 5-5-5"></path>
+              </svg>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-white">SEO Optimization</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-300">Technical structure, content hierarchy, and page signals that help your website compete better online.</p>
+            <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20to%20get%20started%20with%20SEO%20Optimization" target="_blank" rel="noreferrer" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-200 transition hover:text-cyan-100">
+              Get Started
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14"></path>
+                <path d="m13 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal section-shell relative rounded-[2rem] p-6">
+            <div class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-300/10 text-amber-200">
+              <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="6" width="18" height="12" rx="2"></rect>
+                <path d="M7 10h10"></path>
+                <path d="M7 14h5"></path>
+              </svg>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-white">CRM Integration</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-300">Connect forms, lead capture, and backend flows so enquiries are easier to manage and follow up.</p>
+            <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20to%20get%20started%20with%20CRM%20Integration" target="_blank" rel="noreferrer" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-200 transition hover:text-cyan-100">
+              Get Started
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14"></path>
+                <path d="m13 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 reveal text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.35em] text-cyan-200">Projects</p>
+          <h2 class="mt-4 font-display text-3xl font-bold text-white sm:text-4xl">Project styles built to impress clients and protect private work</h2>
+          <p class="mx-auto mt-4 max-w-3xl text-base leading-8 text-slate-400">
+            Live demos and source access are shared privately to protect project work. Each button routes interested clients to WhatsApp so conversations can move faster.
+          </p>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-3">
+          <article class="project-card reveal section-shell relative rounded-[2rem] p-6">
+            <div class="rounded-[1.75rem] border border-white/10 bg-gradient-to-br from-cyan-300/15 via-blue-400/10 to-transparent p-5">
+              <div class="flex items-center justify-between">
+                <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-slate-200">Project 01</span>
+                <span class="text-xs uppercase tracking-[0.2em] text-cyan-200">Lead Capture</span>
+              </div>
+              <p class="mt-14 text-sm uppercase tracking-[0.22em] text-slate-400">Luxury service landing page</p>
+            </div>
+            <h3 class="mt-6 text-2xl font-bold text-white">Luxora Interiors</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-300">A premium landing page concept focused on trust-building, consultation bookings, and WhatsApp enquiry flow for a luxury interior brand.</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-200">HTML5</span>
+              <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-200">Tailwind CSS</span>
+              <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-200">JavaScript</span>
+            </div>
+            <div class="mt-6 flex gap-3">
+              <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20please%20share%20the%20live%20demo%20for%20Luxora%20Interiors" target="_blank" rel="noreferrer" class="inline-flex flex-1 items-center justify-center rounded-full bg-white/5 px-4 py-3 text-sm font-semibold text-white transition hover:bg-white/10">Live Demo</a>
+              <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20please%20share%20the%20GitHub%20for%20Luxora%20Interiors" target="_blank" rel="noreferrer" class="inline-flex flex-1 items-center justify-center rounded-full border border-white/10 px-4 py-3 text-sm font-semibold text-cyan-200 transition hover:border-cyan-300/35 hover:bg-cyan-300/10">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal section-shell relative rounded-[2rem] p-6">
+            <div class="rounded-[1.75rem] border border-white/10 bg-gradient-to-br from-pink-300/15 via-rose-400/10 to-transparent p-5">
+              <div class="flex items-center justify-between">
+                <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-slate-200">Project 02</span>
+                <span class="text-xs uppercase tracking-[0.2em] text-pink-200">Personal Brand</span>
+              </div>
+              <p class="mt-14 text-sm uppercase tracking-[0.22em] text-slate-400">Creator and coach portfolio</p>
+            </div>
+            <h3 class="mt-6 text-2xl font-bold text-white">AstraFit Coach</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-300">A conversion-driven portfolio site for a fitness coach with premium storytelling, strong social proof, and direct consultation CTAs.</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-200">HTML5</span>
+              <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-200">Tailwind CSS</span>
+              <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-200">Animations</span>
+            </div>
+            <div class="mt-6 flex gap-3">
+              <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20please%20share%20the%20live%20demo%20for%20AstraFit%20Coach" target="_blank" rel="noreferrer" class="inline-flex flex-1 items-center justify-center rounded-full bg-white/5 px-4 py-3 text-sm font-semibold text-white transition hover:bg-white/10">Live Demo</a>
+              <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20please%20share%20the%20GitHub%20for%20AstraFit%20Coach" target="_blank" rel="noreferrer" class="inline-flex flex-1 items-center justify-center rounded-full border border-white/10 px-4 py-3 text-sm font-semibold text-cyan-200 transition hover:border-cyan-300/35 hover:bg-cyan-300/10">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal section-shell relative rounded-[2rem] p-6">
+            <div class="rounded-[1.75rem] border border-white/10 bg-gradient-to-br from-emerald-300/15 via-cyan-400/10 to-transparent p-5">
+              <div class="flex items-center justify-between">
+                <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-slate-200">Project 03</span>
+                <span class="text-xs uppercase tracking-[0.2em] text-emerald-200">CRM Flow</span>
+              </div>
+              <p class="mt-14 text-sm uppercase tracking-[0.22em] text-slate-400">Backend-ready funnel system</p>
+            </div>
+            <h3 class="mt-6 text-2xl font-bold text-white">Nexa CRM Bridge</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-300">A business website concept that blends modern frontend design with form capture, lead routing, and CRM-friendly structure.</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-200">Node.js</span>
+              <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-200">MongoDB</span>
+              <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-200">Lead Forms</span>
+            </div>
+            <div class="mt-6 flex gap-3">
+              <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20please%20share%20the%20live%20demo%20for%20Nexa%20CRM%20Bridge" target="_blank" rel="noreferrer" class="inline-flex flex-1 items-center justify-center rounded-full bg-white/5 px-4 py-3 text-sm font-semibold text-white transition hover:bg-white/10">Live Demo</a>
+              <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20please%20share%20the%20GitHub%20for%20Nexa%20CRM%20Bridge" target="_blank" rel="noreferrer" class="inline-flex flex-1 items-center justify-center rounded-full border border-white/10 px-4 py-3 text-sm font-semibold text-cyan-200 transition hover:border-cyan-300/35 hover:bg-cyan-300/10">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-8 sm:py-10">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal section-shell rounded-[2rem] p-6 sm:p-8 lg:flex lg:items-center lg:justify-between">
+          <div class="max-w-3xl">
+            <p class="text-sm font-semibold uppercase tracking-[0.35em] text-cyan-200">Ready to Build?</p>
+            <h2 class="mt-4 font-display text-3xl font-bold text-white sm:text-4xl">Need a website that brings enquiries, not just compliments?</h2>
+            <p class="mt-4 text-base leading-8 text-slate-300">
+              Let us turn your offer into a fast, premium digital experience with clear messaging, powerful visuals, and strong conversion flow.
+            </p>
+          </div>
+          <div class="mt-6 flex flex-col gap-3 sm:flex-row lg:mt-0">
+            <button type="button" data-modal-open class="rounded-full bg-gradient-to-r from-cyan-300 via-blue-400 to-pink-400 px-6 py-4 text-sm font-semibold text-brand-950 shadow-glow transition hover:scale-[1.02]">Book a Call</button>
+            <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20a%20website" target="_blank" rel="noreferrer" class="rounded-full border border-white/10 bg-white/5 px-6 py-4 text-center text-sm font-semibold text-white transition hover:border-cyan-300/40 hover:bg-white/10">Start on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-8 lg:grid-cols-[0.95fr_1.05fr]">
+          <div class="reveal section-shell rounded-[2rem] p-6 sm:p-8">
+            <p class="text-sm font-semibold uppercase tracking-[0.35em] text-cyan-200">Experience</p>
+            <h2 class="mt-4 font-display text-3xl font-bold text-white sm:text-4xl">Professional exposure with business-facing problem solving</h2>
+            <p class="mt-4 text-base leading-8 text-slate-300">
+              My approach combines client communication, structured thinking, and digital execution. That helps me build websites that are not only attractive, but aligned with real business needs.
+            </p>
+            <div class="mt-8 rounded-[1.75rem] border border-white/10 bg-white/5 p-5">
+              <p class="text-sm font-semibold text-white">Focus Areas</p>
+              <div class="mt-4 flex flex-wrap gap-3">
+                <span class="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2 text-sm text-slate-200">Client Communication</span>
+                <span class="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2 text-sm text-slate-200">Problem Solving</span>
+                <span class="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2 text-sm text-slate-200">Digital Execution</span>
+                <span class="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2 text-sm text-slate-200">Business Understanding</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-6">
+            <div class="reveal section-shell rounded-[2rem] p-6 sm:p-8">
+              <div class="flex gap-5">
+                <div class="relative flex flex-col items-center">
+                  <span class="mt-1 h-4 w-4 rounded-full bg-gradient-to-r from-cyan-300 to-blue-400"></span>
+                  <span class="mt-3 h-full w-px bg-gradient-to-b from-cyan-300/60 to-transparent"></span>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-[0.28em] text-cyan-100">Timeline Highlight</p>
+                  <h3 class="mt-3 text-2xl font-bold text-white">Kotak Mahindra Bank Internship</h3>
+                  <p class="mt-2 text-sm text-slate-400">Internship Experience</p>
+                  <p class="mt-4 text-sm leading-7 text-slate-300">
+                    Gained practical exposure to customer-facing processes, structured workflows, and real-world business coordination. This strengthened my ability to work with clarity, professionalism, and execution discipline.
+                  </p>
+                  <ul class="mt-5 space-y-3 text-sm text-slate-300">
+                    <li class="flex gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-cyan-300"></span><span>Observed professional communication and business process handling.</span></li>
+                    <li class="flex gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-cyan-300"></span><span>Developed a stronger understanding of service quality and structured operations.</span></li>
+                    <li class="flex gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-cyan-300"></span><span>Applied business awareness to digital solutions and client-oriented web thinking.</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="reveal section-shell rounded-[2rem] p-6">
+              <p class="text-xs font-semibold uppercase tracking-[0.28em] text-cyan-100">How this helps clients</p>
+              <p class="mt-3 text-sm leading-7 text-slate-300">
+                Exposure to business environments shaped a more practical web approach for me. I think beyond visuals and focus on clarity, trust, and better conversion flow for real users.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 reveal text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.35em] text-cyan-200">Education</p>
+          <h2 class="mt-4 font-display text-3xl font-bold text-white sm:text-4xl">Academic background with commerce and business foundations</h2>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-2">
+          <article class="reveal section-shell rounded-[2rem] p-6 sm:p-8">
+            <p class="text-xs font-semibold uppercase tracking-[0.28em] text-blue-100">University</p>
+            <h3 class="mt-3 text-2xl font-bold text-white">Arka Jain University</h3>
+            <p class="mt-2 text-sm text-slate-400">B.Com</p>
+            <p class="mt-5 text-sm leading-7 text-slate-300">
+              A commerce-focused education that strengthened my understanding of business structure, decision-making, and client-facing communication.
+            </p>
+          </article>
+
+          <article class="reveal section-shell rounded-[2rem] p-6 sm:p-8">
+            <p class="text-xs font-semibold uppercase tracking-[0.28em] text-pink-100">Higher Secondary</p>
+            <h3 class="mt-3 text-2xl font-bold text-white">12th Standard</h3>
+            <p class="mt-5 text-sm leading-7 text-slate-300">
+              Completed higher secondary education with a commerce-oriented academic path that supports structured business thinking.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-8 lg:grid-cols-[0.95fr_1.05fr]">
+          <div class="reveal section-shell rounded-[2rem] p-6 sm:p-8">
+            <p class="text-sm font-semibold uppercase tracking-[0.35em] text-cyan-200">Certifications</p>
+            <h2 class="mt-4 font-display text-3xl font-bold text-white sm:text-4xl">Professional exposure backed by documented experience</h2>
+            <p class="mt-4 text-base leading-8 text-slate-300">
+              The Kotak internship certificate reflects hands-on experience in a professional environment, reinforcing discipline, business awareness, and client-oriented thinking.
+            </p>
+          </div>
+
+          <div class="reveal section-shell rounded-[2rem] p-6 sm:p-8">
+            <p class="text-xs font-semibold uppercase tracking-[0.28em] text-pink-100">Certification</p>
+            <h3 class="mt-3 text-2xl font-bold text-white">Kotak Internship Certificate</h3>
+            <p class="mt-4 text-sm leading-7 text-slate-300">
+              Recognizes internship completion and practical exposure to professional operations, communication, and structured workflow standards.
+            </p>
+            <div class="mt-6 rounded-3xl border border-white/10 bg-white/5 p-4">
+              <p class="text-sm font-semibold text-white">Languages</p>
+              <div class="mt-3 flex flex-wrap gap-3">
+                <span class="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2 text-sm text-slate-200">Hindi</span>
+                <span class="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2 text-sm text-slate-200">English</span>
+                <span class="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2 text-sm text-slate-200">Bhojpuri</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-16 sm:py-20 lg:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-[0.95fr_1.05fr]">
+        <div class="reveal section-shell rounded-[2rem] p-6 sm:p-8">
+          <p class="text-sm font-semibold uppercase tracking-[0.35em] text-cyan-200">Contact</p>
+          <h2 class="mt-4 font-display text-3xl font-bold text-white sm:text-4xl">Let us build something premium for your business</h2>
+          <p class="mt-4 text-base leading-8 text-slate-300">
+            Whether you need a business website, a personal portfolio, or a high-converting landing page, the fastest way to get started is through WhatsApp or a short booking form.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <div class="rounded-[1.75rem] border border-white/10 bg-white/5 p-5">
+              <p class="text-xs uppercase tracking-[0.24em] text-slate-400">Phone</p>
+              <a href="tel:+917870406691" class="mt-2 inline-block text-lg font-semibold text-white transition hover:text-cyan-200">+91 78704 06691</a>
+            </div>
+            <div class="rounded-[1.75rem] border border-white/10 bg-white/5 p-5">
+              <p class="text-xs uppercase tracking-[0.24em] text-slate-400">Email</p>
+              <a href="mailto:mehulprasad@example.com" class="mt-2 inline-block text-lg font-semibold text-white transition hover:text-cyan-200">mehulprasad@example.com</a>
+            </div>
+            <div class="rounded-[1.75rem] border border-white/10 bg-white/5 p-5">
+              <p class="text-xs uppercase tracking-[0.24em] text-slate-400">Location</p>
+              <p class="mt-2 text-lg font-semibold text-white">India</p>
+            </div>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20a%20website" target="_blank" rel="noreferrer" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white transition hover:border-cyan-300/35 hover:bg-cyan-300/10" aria-label="WhatsApp">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.05 4.91A9.82 9.82 0 0 0 12.08 2C6.6 2 2.14 6.45 2.14 11.93c0 1.76.46 3.49 1.33 5.02L2 22l5.2-1.37a9.9 9.9 0 0 0 4.87 1.24h.01c5.48 0 9.93-4.45 9.93-9.93 0-2.65-1.03-5.14-2.96-7.03Z"></path>
+              </svg>
+            </a>
+            <a href="mailto:mehulprasad@example.com" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white transition hover:border-cyan-300/35 hover:bg-cyan-300/10" aria-label="Email">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 6h16v12H4z"></path>
+                <path d="m4 7 8 6 8-6"></path>
+              </svg>
+            </a>
+            <a href="tel:+917870406691" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white transition hover:border-cyan-300/35 hover:bg-cyan-300/10" aria-label="Call">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.79.63 2.64a2 2 0 0 1-.45 2.11L8 9.91a16 16 0 0 0 6.09 6.09l1.44-1.24a2 2 0 0 1 2.11-.45c.85.3 1.74.51 2.64.63A2 2 0 0 1 22 16.92Z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="reveal section-shell rounded-[2rem] p-6 sm:p-8">
+          <p class="text-xs font-semibold uppercase tracking-[0.28em] text-cyan-100">What happens next</p>
+          <h3 class="mt-3 text-2xl font-bold text-white">A simple process for faster project starts</h3>
+          <div class="mt-8 grid gap-4 sm:grid-cols-3">
+            <div class="rounded-[1.5rem] border border-white/10 bg-white/5 p-4">
+              <p class="text-3xl font-bold text-white">01</p>
+              <p class="mt-3 text-sm leading-7 text-slate-300">Share your idea or business goal using WhatsApp or the booking form.</p>
+            </div>
+            <div class="rounded-[1.5rem] border border-white/10 bg-white/5 p-4">
+              <p class="text-3xl font-bold text-white">02</p>
+              <p class="mt-3 text-sm leading-7 text-slate-300">Get a clear direction on the right website type, structure, and next steps.</p>
+            </div>
+            <div class="rounded-[1.5rem] border border-white/10 bg-white/5 p-4">
+              <p class="text-3xl font-bold text-white">03</p>
+              <p class="mt-3 text-sm leading-7 text-slate-300">Move into build mode with a premium, responsive, client-ready execution plan.</p>
+            </div>
+          </div>
+
+          <div class="mt-8 rounded-[1.75rem] border border-white/10 bg-gradient-to-br from-cyan-300/10 via-blue-400/10 to-pink-400/10 p-6">
+            <p class="text-sm leading-8 text-slate-200">
+              Prefer quick action? Use the booking form for structured details, or message directly on WhatsApp for the fastest response.
+            </p>
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+              <button type="button" data-modal-open class="rounded-full bg-gradient-to-r from-cyan-300 via-blue-400 to-pink-400 px-6 py-4 text-sm font-semibold text-brand-950 shadow-glow transition hover:scale-[1.02]">Book a Call</button>
+              <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20a%20website" target="_blank" rel="noreferrer" class="rounded-full border border-white/10 bg-white/5 px-6 py-4 text-center text-sm font-semibold text-white transition hover:border-cyan-300/35 hover:bg-white/10">WhatsApp Me</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-slate-950/40">
+    <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+        <div>
+          <p class="font-display text-2xl font-bold text-white">Mehul Prasad</p>
+          <p class="mt-3 max-w-xl text-sm leading-7 text-slate-400">
+            Premium web development and digital solutions for businesses, founders, and personal brands that want more credibility and more client conversations.
+          </p>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.28em] text-slate-400">Quick Links</p>
+            <div class="mt-4 flex flex-col gap-3 text-sm text-slate-300">
+              <a href="#about" data-scroll class="transition hover:text-cyan-200">About</a>
+              <a href="#services" data-scroll class="transition hover:text-cyan-200">Services</a>
+              <a href="#projects" data-scroll class="transition hover:text-cyan-200">Projects</a>
+              <a href="#contact" data-scroll class="transition hover:text-cyan-200">Contact</a>
+            </div>
+          </div>
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.28em] text-slate-400">Connect</p>
+            <div class="mt-4 flex items-center gap-3">
+              <a href="https://wa.me/917870406691?text=Hello%20Mehul,%20I%20want%20a%20website" target="_blank" rel="noreferrer" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white transition hover:border-cyan-300/35 hover:bg-cyan-300/10" aria-label="WhatsApp">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19.05 4.91A9.82 9.82 0 0 0 12.08 2C6.6 2 2.14 6.45 2.14 11.93c0 1.76.46 3.49 1.33 5.02L2 22l5.2-1.37a9.9 9.9 0 0 0 4.87 1.24h.01c5.48 0 9.93-4.45 9.93-9.93 0-2.65-1.03-5.14-2.96-7.03Z"></path>
+                </svg>
+              </a>
+              <a href="mailto:mehulprasad@example.com" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white transition hover:border-cyan-300/35 hover:bg-cyan-300/10" aria-label="Email">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 6h16v12H4z"></path>
+                  <path d="m4 7 8 6 8-6"></path>
+                </svg>
+              </a>
+              <a href="tel:+917870406691" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white transition hover:border-cyan-300/35 hover:bg-cyan-300/10" aria-label="Phone">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.79.63 2.64a2 2 0 0 1-.45 2.11L8 9.91a16 16 0 0 0 6.09 6.09l1.44-1.24a2 2 0 0 1 2.11-.45c.85.3 1.74.51 2.64.63A2 2 0 0 1 22 16.92Z"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; <span id="currentYear"></span> Mehul Prasad. All rights reserved.</p>
+        <p>Designed to convert attention into enquiries.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="callModal" class="modal-hidden fixed inset-0 z-[90] flex items-center justify-center bg-slate-950/75 px-4 py-10 backdrop-blur-md transition duration-300">
+    <div class="absolute inset-0" data-modal-close></div>
+    <div class="section-shell relative z-10 w-full max-w-2xl rounded-[2rem] p-6 sm:p-8">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.28em] text-cyan-100">Book a Call</p>
+          <h2 class="mt-3 font-display text-2xl font-bold text-white sm:text-3xl">Tell me about the website you need</h2>
+        </div>
+        <button type="button" data-modal-close class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-100 transition hover:bg-white/10" aria-label="Close modal">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m6 6 12 12"></path>
+            <path d="m18 6-12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <p class="mt-4 text-sm leading-7 text-slate-400">
+        Submit the form and you will see a success message before being redirected to WhatsApp with your details pre-filled.
+      </p>
+
+      <div id="formSuccess" class="mt-6 hidden rounded-[1.5rem] border border-emerald-400/25 bg-emerald-400/10 p-4 text-sm text-emerald-100">
+        Thanks, your details are captured. Opening WhatsApp to continue the conversation.
+      </div>
+
+      <form id="leadForm" class="mt-6 space-y-5" novalidate>
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label for="name" class="mb-2 block text-sm font-medium text-slate-200">Name</label>
+            <input id="name" name="name" type="text" class="w-full rounded-2xl border border-white/10 bg-slate-950/70 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-cyan-300/40" placeholder="Your full name">
+            <p class="mt-2 hidden text-sm text-rose-300" data-error-for="name"></p>
+          </div>
+          <div>
+            <label for="phone" class="mb-2 block text-sm font-medium text-slate-200">Phone Number <span class="text-rose-300">*</span></label>
+            <input id="phone" name="phone" type="tel" class="w-full rounded-2xl border border-white/10 bg-slate-950/70 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-cyan-300/40" placeholder="+91 98765 43210" required>
+            <p class="mt-2 hidden text-sm text-rose-300" data-error-for="phone"></p>
+          </div>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label for="email" class="mb-2 block text-sm font-medium text-slate-200">Email</label>
+            <input id="email" name="email" type="email" class="w-full rounded-2xl border border-white/10 bg-slate-950/70 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-cyan-300/40" placeholder="name@example.com">
+            <p class="mt-2 hidden text-sm text-rose-300" data-error-for="email"></p>
+          </div>
+          <div>
+            <label for="websiteType" class="mb-2 block text-sm font-medium text-slate-200">Type of Website Needed</label>
+            <select id="websiteType" name="websiteType" class="w-full rounded-2xl border border-white/10 bg-slate-950/70 px-4 py-3 text-white outline-none transition focus:border-cyan-300/40">
+              <option value="Business Website">Business Website</option>
+              <option value="Portfolio">Portfolio</option>
+              <option value="E-commerce">E-commerce</option>
+              <option value="Custom">Custom</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="message" class="mb-2 block text-sm font-medium text-slate-200">Message</label>
+          <textarea id="message" name="message" rows="4" class="w-full rounded-[1.5rem] border border-white/10 bg-slate-950/70 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-cyan-300/40" placeholder="Share your business, goals, or what you want the website to achieve"></textarea>
+          <p class="mt-2 hidden text-sm text-rose-300" data-error-for="message"></p>
+        </div>
+
+        <button id="leadSubmitButton" type="submit" class="inline-flex w-full items-center justify-center rounded-full bg-gradient-to-r from-cyan-300 via-blue-400 to-pink-400 px-6 py-4 text-sm font-semibold text-brand-950 shadow-glow transition hover:scale-[1.01]">
+          Submit and Continue on WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="pointer-events-none fixed right-4 top-24 z-[95] translate-y-4 rounded-2xl border border-emerald-400/25 bg-emerald-400/10 px-5 py-4 text-sm text-emerald-100 opacity-0 transition duration-300">
+    Message sent successfully.
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
